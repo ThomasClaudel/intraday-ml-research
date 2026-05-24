@@ -1,0 +1,10 @@
+{
+  "60": {
+    "crypto": ["BTCUSD", "ETHUSD"],
+    "forex": ["EURUSD", "GBPUSD"]
+  },
+  "240": {
+    "crypto": ["BTCUSD"],
+    "forex": ["EURUSD"]
+  }
+}

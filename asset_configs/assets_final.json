@@ -1,0 +1,20 @@
+{
+  "30": {
+    "crypto": ["BTCUSD", "ETHUSD", "SOLUSD", "BNBUSD", "ADAUSD", "XRPUSD", "DOGEUSD"],
+    "forex": ["EURUSD", "GBPUSD", "USDJPY", "AUDUSD", "USDCAD", "USDCHF", "NZDUSD"],
+    "indices": ["US500", "USTEC", "GER40"],
+    "commodities": ["XAUUSD", "XAGUSD", "USOIL"]
+  },
+  "60": {
+    "crypto": ["BTCUSD", "ETHUSD", "SOLUSD"],
+    "forex": ["EURUSD", "GBPUSD", "USDJPY"],
+    "indices": ["US500", "USTEC"],
+    "commodities": ["XAUUSD"]
+  },
+  "240": {
+    "crypto": ["BTCUSD", "ETHUSD"],
+    "forex": ["EURUSD", "GBPUSD"],
+    "indices": ["US500"],
+    "commodities": ["XAUUSD"]
+  }
+}
